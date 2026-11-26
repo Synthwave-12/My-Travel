@@ -1,0 +1,7 @@
+{
+    "scope": "x_2325624_mytravel",
+    "scopeId": "46b1d7b483f0d310383ac7c6feaad3db",
+    "name": "My Travel",
+    "tsconfigPath": "./src/server/tsconfig.json",
+    "defaultLanguage": "en"
+}
