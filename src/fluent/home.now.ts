@@ -1,9 +1,6 @@
 import '@servicenow/sdk/global';
-import { Table, Role, IntegerColumn, DateColumn, Acl } from '@servicenow/sdk/core';
+import { Table, Role, IntegerColumn, DateColumn, ReferenceColumn, Acl } from '@servicenow/sdk/core';
 
-/*  |======================================================|
-    |==================  ROLES  ===========================|
-    |======================================================|    */
 Role({
     name: "x_2325624_mytravel.travel_admin",
     description: "Travel admins have full access to the My travel app to view, update, and delete all requests. They can also configure My Travel system properties.",
@@ -21,11 +18,9 @@ Role({
     description: "Travellers can submit new travel requests, and view travel requests they have created or created by someone else, but they are a traveller."
 });
 
-/*  |======================================================|
-    |==================  TABLES  ==========================|
-    |======================================================|    */
-export const x_2325624_mytravel_travel_requests = Table({
-    name:       "x_2325624_mytravel_travel_requests",
+
+export const x_2325624_mytravel_travel_request = Table({
+    name:       "x_2325624_mytravel_travel_request",
     label:      "Travel Request",
     extends:    "task",
     schema: {
@@ -96,7 +91,18 @@ export const x_2325624_mytravel_travel_requests = Table({
     }
 });
 
-/*  |======================================================|
-    |===================  ACLs  ===========================|
-    |======================================================|    */
+export const x_2325624_mytravel_traveller = Table({
+    name:       "x_2325624_mytravel_traveller",
+    label:      "Traveller",
+    columns: {},
+    schema: {
+        traveller: ReferenceColumn({
+            label: "Traveller",
+            referenceTable: "sys_user",
+            useReferenceQualifier: "simple",
+            referenceQual: "active=true",
+        })
+    }
+});
 
+export default Acl
