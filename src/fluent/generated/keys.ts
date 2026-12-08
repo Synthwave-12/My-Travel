@@ -113,6 +113,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '0076548516fd4b66959a53ddbc26f55b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -143,6 +144,25 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '02d486958385df10383ac7c6feaad305'
+                        deleted: true
+                        key: {
+                            list_id: {
+                                id: '06d486958385df10383ac7c6feaad302'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'country'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '02f5ced983294728b3b53a40f62489ba'
                         key: {
@@ -156,6 +176,7 @@ declare global {
                     {
                         table: 'sys_choice_set'
                         id: '0379828583095f10383ac7c6feaad3db'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -186,6 +207,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '0598c98b91ef40f2bb8c9ebd7fcdc7b5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -215,6 +237,41 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list'
+                        id: '06d486958385df10383ac7c6feaad302'
+                        key: {
+                            name: 'x_2325624_mytravel_destination'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '06d486958385df10383ac7c6feaad304'
+                        key: {
+                            list_id: {
+                                id: '06d486958385df10383ac7c6feaad302'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'cmn_location_type'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '06f2db8d4a104fd7b58c96f75dbb7a68'
                         deleted: true
@@ -227,6 +284,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '070a5f8b8f8f41f79a205dd66c48a7ec'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -282,6 +340,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '0824665794cc4d519b0d53910a4e47d5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -304,6 +363,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '08f64e0183895f10383ac7c6feaad3d6'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '5729d50d83055f10383ac7c6feaad342'
@@ -321,6 +381,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '091fd6dbbddd46f196877a6b72cd00db'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -365,8 +426,27 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '0ad486958385df10383ac7c6feaad303'
+                        key: {
+                            list_id: {
+                                id: '06d486958385df10383ac7c6feaad302'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '0b663a59301a4786be1545e349bdce11'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -472,6 +552,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '0e0dd4eb7aa743f5ac0b1a9d8aab22fb'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -525,8 +606,27 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '0ed486958385df10383ac7c6feaad305'
+                        key: {
+                            list_id: {
+                                id: '06d486958385df10383ac7c6feaad302'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'raw_risk_score'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '0f0ae80f75184aa9914ec9d871341b10'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -560,6 +660,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '0fb863af370f479ba0ef58083d907652'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -604,6 +705,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '10c36112d46a4f8ca006193d062b94de'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -615,6 +717,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '118ec76cd5194f949e7d1747ee42ac66'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -626,6 +729,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '121134917db04766a00075b24bf15b16'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -637,6 +741,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '122abcf3b4a540279d5e0ad50a4a0935'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -689,6 +794,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '13d6e1cae481425e9acb61fc4450d89d'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -700,6 +806,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '13fe5c95cde84850a383a7529ca9f1e5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -711,6 +818,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '14f5d5f220594c8e9989ef0e02be687c'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -722,6 +830,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '1521ed5302ef4ba1a951cd574ef4a617'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -744,6 +853,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '15a61ada28004c4f93e53927822b753e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -807,6 +917,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '17d832c1e6e54f06a110395d897c469e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -818,6 +929,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '18000e6202a54f7ba5f9c13add10d842'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -827,8 +939,27 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '186212518309df10383ac7c6feaad3a4'
+                        key: {
+                            list_id: {
+                                id: '06d486958385df10383ac7c6feaad302'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'destination_country_code'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '18f6e9ff18b3402d8637825b9df9a1a0'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -840,6 +971,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '192cabc2b00947b5804b24015da7dc61'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -864,6 +996,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '19faa5b11d454d99b3f303a0a1ff2df0'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -931,6 +1064,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '1dab8c4d12cf41bf9d028779d1473373'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -942,6 +1076,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '1e2988c9bd5d4785ae0432eca3c31319'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -953,6 +1088,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '1e5a569d519e4ed6845c25edf215c8a9'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -987,6 +1123,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '1f1cdeef3aca40da9c46f411af25be37'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -998,6 +1135,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '1f2abf1e23e740cda040094ba5144d35'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1042,6 +1180,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '20a236c1292d42c490eafb054b9394f8'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1053,6 +1192,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '22448893ecdc4a32918ef7220fea39fc'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1075,6 +1215,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '23c0cfe31de342ecb9d6d068afab3c17'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1159,6 +1300,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '26a82f58f9534af9af155a5f36792c46'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1170,6 +1312,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '26b7d09058e54c17bb57e9fea5802106'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1217,6 +1360,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '27fa9b8cc6014a6fa8693170a1a66f57'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1253,6 +1397,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '28aea01a84824ae7888ff4ba4a484409'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1308,6 +1453,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '2a29358397a248a99dd9e56937f942e8'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1330,6 +1476,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '2a8c0239717f4095ae1b15067ba9cf36'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1341,6 +1488,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '2abd6b9d264149aab399f307135f619e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1363,6 +1511,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '2b6c50b6209c40af868e5b77f7773e6b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1386,6 +1535,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '2bea8c04ef8b40a28cd2d65d9a53288b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1408,6 +1558,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '2c38d2b856e94677aae0e35ce20d3813'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1419,6 +1570,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '2c5285dd5be0470aa6f1ce7e60327116'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1465,6 +1617,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '2d2f83923acf40f0ad2d81730dd8d406'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1487,6 +1640,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '2e75e3b99482436aae8c1273ba991930'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1532,6 +1686,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '308ecc4f6a8848739c65d757c294ec6f'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1543,6 +1698,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '30a55f0948844d53be9243a2e8144643'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1587,6 +1743,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '31b5185a726e4c20ade1c385a867a6e9'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1643,6 +1800,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '328cc53031ff45808b9c251830c95c8e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1654,6 +1812,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '328f655a3060437d86a56e9ce86e0f54'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1684,6 +1843,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '336efa4237604eef90b864d7e0cab30e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1706,6 +1866,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '3610203e16f34800856abc7a1198e336'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1717,6 +1878,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '3642d09ea95a4621b72d2d0e3d1e26ba'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1739,6 +1901,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '369a8702b9c64760bf23f510d62e7c0a'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1750,6 +1913,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '36a5bc93d914495fae304730cbb5073d'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1781,8 +1945,26 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '37821a518309df10383ac7c6feaad362'
+                        key: {
+                            sys_ui_section: {
+                                id: '5729d50d83055f10383ac7c6feaad342'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'destination_country_code'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '378ce58c796b43f79e1eb01c40dd8e90'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1794,6 +1976,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '380dc17ece494e0d8e9b879ffa9a982d'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1837,6 +2020,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '396aa91401624ef5be8e1b7b88671294'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1848,6 +2032,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '39fbea45119d480da4ca904e8f39b7b0'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1870,6 +2055,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '3aaeb6d51f4c489b91e934359dd34401'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1939,6 +2125,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '3d19593958994c468716e890c0f38dc5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -1995,6 +2182,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '3f35f43ded044808b099b8a6fce24c4b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2006,6 +2194,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '3fa0acecea8c4af58ca3b19e299f4422'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2017,6 +2206,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '404f088ab1594aebb5df25d676c91465'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2028,6 +2218,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '408d8c993f1b40d5a89a16b9aa00d713'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2050,6 +2241,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '40f64e0183895f10383ac7c6feaad3d3'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '5729d50d83055f10383ac7c6feaad342'
@@ -2102,8 +2294,18 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '42594279eba74deeb3e20d3fc5424424'
+                        key: {
+                            name: 'x_2325624_mytravel_destination'
+                            element: 'destination_country_code'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '42f33094270540be9ad6a1599cd9e17d'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2126,6 +2328,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '43e8c34621f84aea813746b210684104'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2137,6 +2340,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '443df376be7b4e219a233ff55140acf8'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2179,6 +2383,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '4837a0ad5b024b929f382b54aabf7d3f'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2190,6 +2395,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '48f790fc190740caae0c29f354b4a3ab'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2223,6 +2429,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '4af68bc214e448dfad87738f70facfb3'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2267,6 +2474,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '4cbdcd14c4e942a7b6ab8a0c37054985'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2289,6 +2497,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '4cf64e0183895f10383ac7c6feaad3d5'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '5729d50d83055f10383ac7c6feaad342'
@@ -2336,6 +2545,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '511ba8c5e4334d2db98f125dd6474d21'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2347,6 +2557,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '51487ca5a36944b4bbecc27e0b97bdad'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2358,6 +2569,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '51c7284af17d4eb5aac4f256e7e8d7bc'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2380,6 +2592,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '52398e0583895f10383ac7c6feaad316'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2402,6 +2615,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '529163413377426bbb13684971e02104'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2413,6 +2627,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '52ce6e2230b14d24ad28f033a2ac33f0'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2435,6 +2650,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '5375226ca01c495e933a5013ee6d7d44'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2455,6 +2671,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '538afd01d7974c949b42cf39abed6b9e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2466,6 +2683,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '539848d2da6941bdb8a00cece854ec0c'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2488,6 +2706,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '56366df5d3234b4180093f1e8aa19f9f'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2499,6 +2718,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '5648d0ca8cb14c4894ae69949cb4934f'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2521,6 +2741,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '56a4ebd9acc34c869ae2f223ae86f689'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2555,6 +2776,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '57406f50f66f4bdba908bf2a5d49eb46'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2566,6 +2788,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '57b41ddba0704987b54b4e5752e26e37'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2590,6 +2813,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '57e8f476d97b48dab0cdc351bfffafa5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2719,6 +2943,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '5a098cb3836b4cd1862a759d6a7adb36'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2730,6 +2955,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '5a1f83b4236140cb9f4482c51a5515b3'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2763,6 +2989,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '5ad38026729540d4bc8ce52f7c3cf8b3'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2774,6 +3001,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '5b16400bf84649dab09a8aa5f7201469'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2804,6 +3032,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '5bee8e554227463c8505ef490ec2b85c'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2824,8 +3053,26 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '5d750ed58385df10383ac7c6feaad3d7'
+                        key: {
+                            sys_ui_section: {
+                                id: '5729d50d83055f10383ac7c6feaad342'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'raw_risk_score'
+                            position: '6'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '5d8addb3936945c8882226a928b1fe25'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2919,6 +3166,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6017fa04758d4a1c8031d6290bfa0b64'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2930,6 +3178,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6027b6fdf2154fcfbad9f336fb8b20b8'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2952,6 +3201,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6079a877a1bf416893d89313a74ad894'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -2963,6 +3213,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6087d369063c45869704e2780ab24871'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3029,6 +3280,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '627ebdda8fc24550b5b6ada8d8a43ba6'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3040,6 +3292,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '62d42a23346e42b09bfc8bdce0bf74e6'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3064,6 +3317,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '63f8292a8ff840158c65051e07cc1cba'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3075,6 +3329,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '640da6c5815741eeb65ef528c8835584'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3097,6 +3352,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6448fdad89d64413b8a5ed5e4955cf62'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3119,6 +3375,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '64f5e49a163c4c55a6a4e9a79e580596'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3142,6 +3399,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '653b0df3b3884a96bff3cfb248ce5d88'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3186,6 +3444,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '671a9abb05e44983affdaa68b277b26c'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3244,6 +3503,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '68434a42c1e64d739e867ca85be38f73'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3255,6 +3515,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '68b11489f14e4fca845abc6521b215c9'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3297,6 +3558,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6a220f1af5d74f47a37e6099bee6259b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3319,6 +3581,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6b1db61fbddb4f7c94e9355b356ca907'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3330,6 +3593,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6b65a73d6bc440b39dc647791a5bda14'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3352,6 +3616,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6ba4134fd00f40a4aa911dce6a13303a'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3376,6 +3641,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6cc64764a7a148879040f1e02369199f'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3398,6 +3664,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6d7daf1bc2c840c487013a91af42f70c'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3444,6 +3711,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6e952eabd5a043b3bf914691312392a4'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3455,6 +3723,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6eec16a21a5d40228788109d6f7429b3'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3466,6 +3735,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6f87f3a0dd3b44f991021f6cb8508b37'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3477,6 +3747,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '6fb7f33a895543f7bbddeabe9ef90bc2'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3510,6 +3781,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '71209e07a3a947508e9fe7663e239870'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3532,6 +3804,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '71aded7bc1c24827a328b80a6b7c5ef8'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3565,6 +3838,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '73263883472d4ced82a7b4c7ac416575'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3609,6 +3883,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '740ee68d41954b44848c7fd361584597'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3639,6 +3914,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '753e1c07dec14e19a225a5d11a707fba'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3650,6 +3926,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '755b967077db4d0b8b80ea50acf5341e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3661,6 +3938,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '75a4fcee6e3e45df8845a0ba59e1c72e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3672,6 +3950,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '763d97ecd58c459998780c371489824e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3683,6 +3962,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '766ae6af601d4505b9be9541ba1e9a2e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3713,6 +3993,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '783958b11ab0401eb719776ccd9508ef'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3742,6 +4023,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '78f094e926b54b6da87e3d7746b7cb88'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3773,6 +4055,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '79f226df4d1144d7a9fd3c90422d21e5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3784,6 +4067,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '7ab5d14bb21649498cbe7b8fed1fe1e6'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3795,6 +4079,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '7ad5ef3fa17d44ee8d76196d3b57053b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3806,6 +4091,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '7c2f066967144b9e8e42c17db7411e14'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3828,6 +4114,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '7cfd286bb57d421e99d7ae747b0e6be4'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3839,6 +4126,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '7d3ebb5d71eb44d1a08cc9e9a95e7118'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3861,6 +4149,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '7e15ea88cc1c4ea09cb7cf7cb08a1b5e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3884,6 +4173,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '7e22de05447e4b65b51035cde9c3f8a3'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3950,6 +4240,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '7f850f7400c24ed1b2c54b34a8754bb2'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -3983,6 +4274,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '80efb60be6bf4639b5ed5d4fd440ba94'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4011,6 +4303,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '80f64e0183895f10383ac7c6feaad3d5'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '5729d50d83055f10383ac7c6feaad342'
@@ -4028,6 +4321,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '818361c523ba440f95f7ae075add5ff5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4050,12 +4344,31 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '81e3d5951e234deba15dcf6ffa543811'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
                             value: 'SWZ'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '82d486958385df10383ac7c6feaad306'
+                        key: {
+                            list_id: {
+                                id: '06d486958385df10383ac7c6feaad302'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'sys_updated_on'
                         }
                     },
                     {
@@ -4083,6 +4396,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8352a62edf9543ad8d60cd20252e5b85'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4117,6 +4431,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8400c330a35b4fa4b253937da7aeda13'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4128,6 +4443,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '84183ce850e8457e92bc005b8e06fcbe'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4151,6 +4467,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '84c70b05ef3848e2be65534f21aa2c12'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4162,6 +4479,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '84e9936c16ad4af7b01cbc2c33587548'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4190,6 +4508,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8535548bcc76459d98e0ea4985ce5c04'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4234,12 +4553,31 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '86a99041fa10474c834a34ef49e22204'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
                             value: 'VAT'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '86d486958385df10383ac7c6feaad305'
+                        key: {
+                            list_id: {
+                                id: '06d486958385df10383ac7c6feaad302'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'destination_risk_level'
                         }
                     },
                     {
@@ -4279,6 +4617,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '87df86d5766e450aae54029e44616409'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4290,6 +4629,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8839382e49834f19af313d0d5cbf4cc5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4312,6 +4652,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '88bf92f3e57641c2998744f97143118e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4323,6 +4664,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '88d5385524284bf191359e2ffc0afbcc'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4343,8 +4685,27 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '8ad486958385df10383ac7c6feaad304'
+                        key: {
+                            list_id: {
+                                id: '06d486958385df10383ac7c6feaad302'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'parent'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '8b8f227d9c884fe3b16c4a61d99975b8'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4374,6 +4735,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8bc04042fa92404e8815b668cc592f5d'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4385,6 +4747,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8c1651bc8d1744459bba4114076a054a'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4396,6 +4759,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8c1d8d4064c04e1bae1bbaab8acdb8a3'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4451,6 +4815,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8cfe8f962a304ef4a5c15272b71ef512'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4462,6 +4827,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8dad8ac2b48b491da2d2b64f5a526c37'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4473,6 +4839,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '8dbcd806694745da9db056e3d5eea2de'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4515,6 +4882,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '8ed486958385df10383ac7c6feaad303'
+                        key: {
+                            list_id: {
+                                id: '06d486958385df10383ac7c6feaad302'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'active'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '8f55940ef82341a4922c0ae08b622f7b'
                         key: {
@@ -4540,6 +4925,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '90e963b9b2a747a5b08136f039f62ae6'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4571,12 +4957,30 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '9112753fe81c4075a1da24f75e3379a0'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
                             value: 'NRU'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '91750ed58385df10383ac7c6feaad3d7'
+                        key: {
+                            sys_ui_section: {
+                                id: '5729d50d83055f10383ac7c6feaad342'
+                                key: {
+                                    name: 'x_2325624_mytravel_destination'
+                                    caption: 'NULL'
+                                    view: 'Default view'
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'destination_risk_level'
+                            position: '5'
                         }
                     },
                     {
@@ -4604,6 +5008,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '925e944e60524086b95b16421efd40af'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4626,6 +5031,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '92ff7115a20e4f6aa660c6898d23cf41'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4637,6 +5043,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '93247b8e8d5243018b00328a259dfd34'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4656,6 +5063,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '9345f083ed4e415282a5afee94b67bcc'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4678,6 +5086,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '93aa1de089d14918bac88522d2c3f37d'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4713,6 +5122,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '93de24f2da904a438c679e5aae49f0c2'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4764,6 +5174,14 @@ declare global {
                             value: 'AUS'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '97abd53cc31d4bebadfdc186dcbd46db'
+                        key: {
+                            name: 'x_2325624_mytravel_destination'
+                            element: 'destination_country_code'
                         }
                     },
                     {
@@ -4830,6 +5248,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '9d78ee2a5b4948eba976cd360fa2a62e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4881,6 +5300,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '9eb8b855a346471e818608337621cb15'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4903,6 +5323,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: '9f690f6148214694a2905df89361740b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4958,6 +5379,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a113b22e2f4d437bb3271f8b4ba3fad6'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4969,6 +5391,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a130d6c2c0904cb79bea9cfedaa8fb12'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -4980,6 +5403,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a134e2984fc04fa8af4290259853bb18'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5026,6 +5450,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a30742d6503a4d9aa5b81cba2865ae03'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5037,6 +5462,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a41361343348454a90f50271c79667f9'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5048,6 +5474,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a4f194d4364143e1a3f2aaff01358e02'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5092,6 +5519,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a686f58315034536a665e0396fa502d0'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5103,6 +5531,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a6adb51bea5b41f6a0cef4a5aceb384c'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5137,6 +5566,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a74483ce68db4e5a9b8b9508834a3c90'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5148,6 +5578,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a759cfc9e88f4f23901bdc987188afa2'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5214,6 +5645,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'a997276f529c4ee79e58d15822bd3211'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5248,6 +5680,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'abc54476d3dc47dbbef5721131334829'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5279,6 +5712,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'ae087f58a38c4ffabfc711a3fe21b9d8'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5290,6 +5724,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'ae40bb7bd12c403dbe01698949d3b88b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5301,6 +5736,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'af3bf5c0d1424b29a7d095bcd8ca6c69'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5312,6 +5748,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b05e02885c4b4102ba97066907fc04fe'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5345,6 +5782,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b18928cf720f482bb9a0afd33c5817bc'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5367,6 +5805,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b2445ccbdf3e40b99970c5cfad76a328'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5401,6 +5840,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b2c14988016e4da2a1d76d72d935fd0b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5435,6 +5875,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b365b7b9386146b9b89b1cf090287592'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5457,6 +5898,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b504aabcc5b5451cb7744e33716b6fa1'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5479,6 +5921,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b58fad83c7814e209e245ea76d7161ba'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5490,6 +5933,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b60aac1604b240658dcbe44a16a215b2'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5512,6 +5956,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b6a7ab3439514b51b7fdb2b1e9c7ec9e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5523,6 +5968,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b6b797b9a73841fa80711a8346501747'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5534,6 +5980,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b72325f341b54a5fa75a202a8e42506d'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5590,6 +6037,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b960d425a46d4b3fb57b4854eca444ad'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5633,6 +6081,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'b9d842535eaf4a40b44a4f87380070f8'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5668,6 +6117,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'bb5ba112b6e34d4e8874f9ed590076b0'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5679,6 +6129,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'bc7167db93524348ae6bd53f0beb179f'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5690,6 +6141,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'bc7a3a6b962c46bbb15b9642d1aa3fb4'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5701,6 +6153,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'bd6752e577384aeb8a187ef4731112ec'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5712,6 +6165,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'be378ca748184f3c99dd6777c1e78aa0'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5763,6 +6217,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'bfb4318c425f4f639391395378e09073'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5785,6 +6240,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'c0761818c79e4c8daf45eb8daed1e1bc'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5815,6 +6271,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'c0f64e0183895f10383ac7c6feaad3d7'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '5729d50d83055f10383ac7c6feaad342'
@@ -5876,6 +6333,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'c37d94b460424ec5a2552a0ecf8ab53d'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5915,6 +6373,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'c65060b1d1af42c68b0de2edb66d58f8'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5948,6 +6407,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'c85a21024c064772b10a7b97ede351a5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -5994,6 +6454,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'c9beeed7d7cc4e869a0e3f81f7f8961c'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6089,6 +6550,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'cd10303de27d43cea9dbcf0af6d79bfa'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6186,6 +6648,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'cf185571974a4bddb57a5e8e918b6262'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6227,6 +6690,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'd22b958bb6ce4f18a3177d2cd6a84f89'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6238,6 +6702,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'd2c2b9a85d2249a088f39965b2cceefa'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6260,6 +6725,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'd3dcf4820f1545bfbbe8723a3d447c47'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6282,6 +6748,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'd51f41e3cb0142669791d4cfe4ce91b7'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6293,6 +6760,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'd67e6cfba3c24d8fa0ccfc1f8c94ffdb'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6322,6 +6790,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'd87ce59a63c046acb0736a8dd133125e'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6333,6 +6802,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'd8fb7628d1904ce1a312e3c13a77461a'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6364,6 +6834,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'da63bdb569de4c32afa2b448f5200e10'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6375,6 +6846,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'dae861464ad247218e12fd26367034e7'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6386,6 +6858,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'dafdb55d670e4e68aee77bb581a46344'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6397,6 +6870,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'db4ebec05f944ee0b4cf94dcbe996bd1'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6487,6 +6961,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'de6aec8ce8944ea0960b0c80aa60c9d9'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6509,6 +6984,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'e0653617bad647ea812f939c00645eb4'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6520,6 +6996,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'e08950e6d36843339f74561c682bcba3'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6596,6 +7073,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'e4651484de084583adab7e6337a59106'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6607,6 +7085,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'e52120d22d894a5e9b1b2f4379e36ace'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6629,6 +7108,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'e712b789802941519b599eefeaf1eadf'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6651,6 +7131,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'e763c81489014e25a15b806b46fe3321'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6673,6 +7154,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'e901a212016d4c15acb9d8c9e9794b45'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6695,6 +7177,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'ea462178732f46d18e75d5657b67f044'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6706,6 +7189,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'eb1833c17333441fa50d4a945e830d3b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6750,6 +7234,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'ed26423a0edd45db9a355241e554c149'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6773,6 +7258,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'eeaa8eff8e9b48428aa0b47ab60765c3'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6784,6 +7270,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'eee9fa3638b14bb691d46c6b6647b7e2'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6795,6 +7282,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f0c3c01a6e4b4729b8b36eedb9429be7'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6817,6 +7305,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f1c45be22f8142febeab4df7189449a5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6839,6 +7328,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f3632ee0d7c84473b0787cabff52f045'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6860,6 +7350,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f3d8710c46a542dc91544e50b9af0edf'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6871,6 +7362,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f4781d5edfcb436eaeb5bc56ae25c3ea'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6926,6 +7418,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f575392e72df46b880e3657dfa489416'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6937,6 +7430,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f59ca05bc30449459bad54f90f23d85f'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6981,6 +7475,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f74fd4e7cd874b8cb870dc206f67eaed'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -6992,6 +7487,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f7a524e947f6492181bc5b1785feab55'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -7037,6 +7533,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f91d824edc494596bbd34b8a73be87e5'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -7064,6 +7561,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'f9d06f464e7d4770acd143bbdcde802f'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -7086,6 +7584,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'fa1e0b0ccd4a4612bf7a7b232efd07f7'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -7119,6 +7618,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'fc8c300789184e2ab524d4f5a2c3063b'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -7142,6 +7642,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'fcb0399a614b40c9a27d45ea9ec03c93'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -7174,6 +7675,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'fe231ab6073c41e0a4d35b585ce9d08d'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'
@@ -7230,6 +7732,7 @@ declare global {
                     {
                         table: 'sys_choice'
                         id: 'ff6806a7c6ee4aafbddc9097c626da82'
+                        deleted: true
                         key: {
                             name: 'x_2325624_mytravel_destination'
                             element: 'country'

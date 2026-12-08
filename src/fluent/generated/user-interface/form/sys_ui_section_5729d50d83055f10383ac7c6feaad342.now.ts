@@ -31,15 +31,6 @@ Record({
     },
 })
 Record({
-    $id: Now.ID['40f64e0183895f10383ac7c6feaad3d3'],
-    table: 'sys_ui_element',
-    data: {
-        element: 'country',
-        position: 2,
-        sys_ui_section: '5729d50d83055f10383ac7c6feaad342',
-    },
-})
-Record({
     $id: Now.ID['0cf64e0183895f10383ac7c6feaad3d3'],
     table: 'sys_ui_element',
     data: {
@@ -59,39 +50,29 @@ Record({
     },
 })
 Record({
-    $id: Now.ID['80f64e0183895f10383ac7c6feaad3d5'],
+    $id: Now.ID['91750ed58385df10383ac7c6feaad3d7'],
     table: 'sys_ui_element',
     data: {
-        element: 'latitude',
+        element: 'destination_risk_level',
         position: 5,
         sys_ui_section: '5729d50d83055f10383ac7c6feaad342',
     },
 })
 Record({
-    $id: Now.ID['4cf64e0183895f10383ac7c6feaad3d5'],
+    $id: Now.ID['5d750ed58385df10383ac7c6feaad3d7'],
     table: 'sys_ui_element',
     data: {
-        element: 'longitude',
+        element: 'raw_risk_score',
         position: 6,
         sys_ui_section: '5729d50d83055f10383ac7c6feaad342',
     },
 })
 Record({
-    $id: Now.ID['08f64e0183895f10383ac7c6feaad3d6'],
+    $id: Now.ID['37821a518309df10383ac7c6feaad362'],
     table: 'sys_ui_element',
     data: {
-        element: '.end_split',
-        position: 7,
-        sys_ui_section: '5729d50d83055f10383ac7c6feaad342',
-        type: '.end_split',
-    },
-})
-Record({
-    $id: Now.ID['c0f64e0183895f10383ac7c6feaad3d7'],
-    table: 'sys_ui_element',
-    data: {
-        element: 'full_name',
-        position: 8,
+        element: 'destination_country_code',
+        position: 2,
         sys_ui_section: '5729d50d83055f10383ac7c6feaad342',
     },
 })
